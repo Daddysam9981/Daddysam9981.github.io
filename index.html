@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jelly Fill — Support &amp; Help</title>
+  <meta name="description" content="Official support page for Jelly Fill, a cozy rectangle-partitioning logic puzzle game for iOS." />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --soft: #F3EEE6;
+      --text: #2C3A36;
+      --sub: #667873;
+      --mint: #3FBFA3;
+      --mint-dark: #2EA389;
+      --border: rgba(44, 58, 54, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141422;
+        --card: #1E1F33;
+        --soft: #262842;
+        --text: #F2F4FA;
+        --sub: #9EA6C0;
+        --mint: #4FD1B5;
+        --mint-dark: #3FBFA3;
+        --border: rgba(255, 255, 255, 0.08);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      letter-spacing: -0.02em;
+    }
+    .tagline {
+      margin: 0;
+      color: var(--sub);
+      font-size: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+    }
+    .faq-item {
+      padding: 12px 0;
+      border-top: 1px solid var(--border);
+    }
+    .faq-item:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+    .faq-q {
+      font-weight: 700;
+      margin: 0 0 4px;
+      font-size: 16px;
+    }
+    .faq-a {
+      margin: 0;
+      color: var(--sub);
+      font-size: 15px;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--mint);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .cta:hover {
+      background: var(--mint-dark);
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      color: var(--sub);
+      font-size: 13px;
+    }
+    footer a {
+      color: var(--mint);
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <img class="icon" src="./icon.png" alt="Jelly Fill App Icon" />
+      <h1>Jelly Fill</h1>
+      <p class="tagline">A cozy, squishy number-logic puzzle for iOS</p>
+    </header>
+
+    <section class="card">
+      <h2>How to Play</h2>
+      <p class="faq-a">
+        Drag across the grid to stretch bouncy jelly rectangles. Every rectangle must contain
+        <strong>exactly one number</strong>, and its total number of cells must match that number.
+        Fill the entire board with zero gaps to clear the level, collect stars, and unlock cute
+        Jelly Pals and skins!
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <p class="faq-q">How do I restore my "Remove Pop-up Ads" purchase on a new device?</p>
+        <p class="faq-a">
+          Open <strong>Settings</strong> on the home screen and tap <strong>Restore Purchases</strong>.
+          Make sure you are signed in with the same Apple Account used for the original purchase.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">Does "Remove Pop-up Ads" affect optional hint or skin-trial videos?</p>
+        <p class="faq-a">
+          "Remove Pop-up Ads" permanently disables all interstitial pop-up ads between levels.
+          Optional player-initiated rewarded videos (such as extra hints or skin trials) remain
+          available only when you choose to watch them.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">How do I undo a move or remove a placed jelly?</p>
+        <p class="faq-a">
+          Tap any placed jelly on the board to remove it, or tap the <strong>Undo</strong> button
+          at the bottom-left corner to step backward.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">Does Jelly Fill support Dark Mode?</p>
+        <p class="faq-a">
+          Yes! Jelly Fill automatically follows your iPhone's Light/Dark setting, or you can switch
+          manually anytime in <strong>Settings → Theme</strong>.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Contact Support</h2>
+      <p class="faq-a">
+        Found a bug, have a puzzle question, or want to share feedback? We read every email and
+        usually reply within 1–2 business days.
+      </p>
+      <a class="cta" href="mailto:sam19890914@gmail.com?subject=Jelly%20Fill%20iOS%20Support">
+        Email sam19890914@gmail.com
+      </a>
+    </section>
+
+    <footer>
+      <p>
+        <a href="./privacy.html">Privacy Policy</a>
+        &nbsp;·&nbsp;
+        © 2026 Jelly Fill
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
